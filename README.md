@@ -1,9 +1,10 @@
 # TAU-CSC 307 Holiday Practical Assignment
 
-- **Full name:** YOUR FULL NAME
+- **Full name:** Dada Boaz Olamide
 - **Matric number:** 24/10MSS074
+- **Email:** boazdada406@gmail.com
 - **Department:** Software Engineering
-- **Flutter version:** YOUR FLUTTER VERSION
+- **Flutter version:** 3.50.4
 
 ## Apps
 
